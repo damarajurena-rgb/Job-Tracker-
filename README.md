@@ -1,11 +1,10 @@
-<div align="center">
+# CareerPulse
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Track. Optimize. Land.**
 
-  <h1>Built with AI Studio</h2>
+A simple, clean job application tracker built to help job seekers stay organized 
+during their search. Log every application with role, status, deadline, and 
+eligibility notes — all in one dashboard, so nothing falls through the cracks.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Built with AI-assisted no-code tools (Google AI Studio + Gemini) as a hands-on 
+project to learn app development from the ground up.
